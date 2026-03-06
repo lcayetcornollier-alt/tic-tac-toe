@@ -110,7 +110,6 @@ function créerond() {
 }
 let tourdeX = searchParams.get("tour");
 window.addEventListener("load", () => {
-	console.log("a");
 	if (tourdeX == "true") {
 		ronde.classList.add("none");
 	} else {
@@ -282,7 +281,6 @@ plateau.addEventListener("click", () => {
 	}
 
 	if (plateaux[0] == "X" && plateaux[1] == "X" && plateaux[2] == "X") {
-		console.log("Ogagne");
 		case1.classList.remove("caseX");
 		case2.classList.remove("caseX");
 		case3.classList.remove("caseX");
@@ -292,7 +290,6 @@ plateau.addEventListener("click", () => {
 		gagnerX.showModal();
 	}
 	if (plateaux[3] == "X" && plateaux[4] == "X" && plateaux[5] == "X") {
-		console.log("Ogagne");
 		case4.classList.remove("caseX");
 		case5.classList.remove("caseX");
 		case6.classList.remove("caseX");
@@ -302,7 +299,6 @@ plateau.addEventListener("click", () => {
 		gagnerX.showModal();
 	}
 	if (plateaux[6] == "X" && plateaux[7] == "X" && plateaux[8] == "X") {
-		console.log("Ogagne");
 		case7.classList.remove("caseX");
 		case8.classList.remove("caseX");
 		case9.classList.remove("caseX");
@@ -312,7 +308,6 @@ plateau.addEventListener("click", () => {
 		gagnerX.showModal();
 	}
 	if (plateaux[0] == "X" && plateaux[3] == "X" && plateaux[6] == "X") {
-		console.log("Ogagne");
 		case1.classList.remove("caseX");
 		case4.classList.remove("caseX");
 		case7.classList.remove("caseX");
@@ -322,7 +317,6 @@ plateau.addEventListener("click", () => {
 		gagnerX.showModal();
 	}
 	if (plateaux[1] == "X" && plateaux[4] == "X" && plateaux[7] == "X") {
-		console.log("Ogagne");
 		case2.classList.remove("caseX");
 		case5.classList.remove("caseX");
 		case8.classList.remove("caseX");
@@ -332,7 +326,6 @@ plateau.addEventListener("click", () => {
 		gagnerX.showModal();
 	}
 	if (plateaux[2] == "X" && plateaux[5] == "X" && plateaux[8] == "X") {
-		console.log("Ogagne");
 		case3.classList.remove("caseX");
 		case6.classList.remove("caseX");
 		case9.classList.remove("caseX");
@@ -342,7 +335,6 @@ plateau.addEventListener("click", () => {
 		gagnerX.showModal();
 	}
 	if (plateaux[0] == "X" && plateaux[4] == "X" && plateaux[8] == "X") {
-		console.log("Ogagne");
 		case1.classList.remove("caseX");
 		case5.classList.remove("caseX");
 		case9.classList.remove("caseX");
@@ -362,7 +354,6 @@ plateau.addEventListener("click", () => {
 	}
 
 	if (plateaux[0] == "O" && plateaux[1] == "O" && plateaux[2] == "O") {
-		console.log("Ogagne");
 		case1.classList.remove("caseO");
 		case2.classList.remove("caseO");
 		case3.classList.remove("caseO");
@@ -372,7 +363,6 @@ plateau.addEventListener("click", () => {
 		gagnerO.showModal();
 	}
 	if (plateaux[3] == "O" && plateaux[4] == "O" && plateaux[5] == "O") {
-		console.log("Ogagne");
 		case4.classList.remove("caseO");
 		case5.classList.remove("caseO");
 		case6.classList.remove("caseO");
@@ -382,7 +372,6 @@ plateau.addEventListener("click", () => {
 		gagnerO.showModal();
 	}
 	if (plateaux[6] == "O" && plateaux[7] == "O" && plateaux[8] == "O") {
-		console.log("Ogagne");
 		case7.classList.remove("caseO");
 		case8.classList.remove("caseO");
 		case9.classList.remove("caseO");
@@ -392,7 +381,6 @@ plateau.addEventListener("click", () => {
 		gagnerO.showModal();
 	}
 	if (plateaux[0] == "O" && plateaux[3] == "O" && plateaux[6] == "O") {
-		console.log("Ogagne");
 		case1.classList.remove("caseO");
 		case4.classList.remove("caseO");
 		case7.classList.remove("caseO");
@@ -402,7 +390,6 @@ plateau.addEventListener("click", () => {
 		gagnerO.showModal();
 	}
 	if (plateaux[1] == "O" && plateaux[4] == "O" && plateaux[7] == "O") {
-		console.log("Ogagne");
 		case2.classList.remove("caseO");
 		case5.classList.remove("caseO");
 		case8.classList.remove("caseO");
@@ -412,7 +399,6 @@ plateau.addEventListener("click", () => {
 		gagnerO.showModal();
 	}
 	if (plateaux[2] == "O" && plateaux[5] == "O" && plateaux[8] == "O") {
-		console.log("Ogagne");
 		case3.classList.remove("caseO");
 		case6.classList.remove("caseO");
 		case9.classList.remove("caseO");
@@ -422,7 +408,6 @@ plateau.addEventListener("click", () => {
 		gagnerO.showModal();
 	}
 	if (plateaux[0] == "O" && plateaux[4] == "O" && plateaux[8] == "O") {
-		console.log("Ogagne");
 		case1.classList.remove("caseO");
 		case5.classList.remove("caseO");
 		case9.classList.remove("caseO");
@@ -432,7 +417,6 @@ plateau.addEventListener("click", () => {
 		gagnerO.showModal();
 	}
 	if (plateaux[2] == "O" && plateaux[4] == "O" && plateaux[6] == "O") {
-		console.log("Ogagne");
 		case3.classList.remove("caseO");
 		case5.classList.remove("caseO");
 		case7.classList.remove("caseO");
